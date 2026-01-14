@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscrição - Colônia de Férias | CMPV</title>
+
+<style>
+:root{
+  --navy:#0b2a5b;
+  --navy2:#0a2147;
+  --red:#b5121b;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#475569;
+  --border:#e2e8f0;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(180deg,var(--navy),var(--navy2));
+  border-bottom:4px solid var(--red);
+  color:#fff;
+}
+.header-inner{
+  max-width:980px;
+  margin:auto;
+  padding:14px 18px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.logo{
+  width:64px;
+  height:64px;
+  background:#fff;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 8px 22px rgba(0,0,0,.25);
+  overflow:hidden;
+}
+.logo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  padding:6px;
+}
+.brand{line-height:1.2}
+.brand h1{
+  margin:0;
+  font-size:16px;
+  font-weight:800;
+  text-transform:uppercase;
+}
+.brand p{
+  margin:4px 0 0;
+  font-size:12px;
+  opacity:.9;
+}
+
+/* CONTENT */
+.wrap{
+  max-width:980px;
+  margin:28px auto;
+  padding:0 18px;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:22px;
+  box-shadow:0 12px 30px rgba(2,6,23,.08);
+}
+
+.topline{
+  display:flex;
+  gap:12px;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  align-items:flex-start;
+}
+.title{
+  margin:0;
+  font-size:20px;
+  letter-spacing:.2px;
+}
+.sub{
+  margin:8px 0 0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.4;
+}
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 12px;
+  border-radius:999px;
+  border:1px solid var(--border);
+  background:#f8fafc;
+  font-size:12px;
+  color:var(--muted);
+  white-space:nowrap;
+}
+.badge b{color:var(--text)}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:10px;
+}
+
+label{
+  display:block;
+  margin-top:12px;
+  font-size:12px;
+  font-weight:700;
+  color:var(--muted);
+}
+
+input,select{
+  width:100%;
+  margin-top:6px;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  background:#fff;
+  color:var(--text);
+  outline:none;
+}
+input:focus,select:focus{
+  border-color:#94a3b8;
+  box-shadow:0 0 0 4px rgba(148,163,184,.25);
+}
+
+.pill{
+  margin-top:14px;
+  display:inline-flex;
+  gap:10px;
+  padding:10px 14px;
+  border-radius:999px;
+  background:#f8fafc;
+  border:1px solid var(--border);
+  font-weight:800;
+}
+.pill span:last-child{color:var(--navy)}
+
+.row{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:16px;
+}
+button{
+  cursor:pointer;
+  border:0;
+  border-radius:12px;
+  padding:12px 16px;
+  font-weight:800;
+}
+.primary{
+  background:linear-gradient(180deg,var(--navy),var(--navy2));
+  color:#fff;
+}
+.primary:hover{filter:brightness(1.05)}
+.ghost{
+  background:#fff;
+  border:1px solid var(--border);
+  color:var(--navy);
+}
+.ghost:hover{background:#f8fafc}
+
+.error{
+  display:none;
+  margin-top:12px;
+  padding:12px;
+  border-radius:12px;
+  background:#fff1f2;
+  border:1px solid #fecaca;
+  color:#991b1b;
+  font-weight:800;
+  font-size:13px;
+}
+
+.success{
+  display:none;
+  margin-top:18px;
+  padding:16px;
+  border-radius:14px;
+  background:#f0fdf4;
+  border:1px solid #bbf7d0;
+  color:#14532d;
+}
+.success h3{margin:0 0 8px}
+.success p{margin:6px 0; line-height:1.4}
+.divider{height:1px;background:var(--border);margin:16px 0}
+.mono{font-family:ui-monospace, Menlo, Consolas, monospace; font-size:18px}
+
+@media(max-width:760px){
+  .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <img src="brasao.png" alt="Brasão do Círculo Militar da Praia Vermelha">
+    </div>
+    <div class="brand">
+      <h1>Círculo Militar da Praia Vermelha</h1>
+      <p>Inscrição – Colônia de Férias</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="card">
+    <div class="topline">
+      <div>
+        <p class="title"><b>Formulário de Inscrição</b></p>
+        <p class="sub">Preencha os dados abaixo. Ao confirmar, será aberto um e-mail com as informações da inscrição para envio.</p>
+      </div>
+      <div class="badge">
+        Valores: <b>Sócio R$ 350,00</b> • <b>Não sócio R$ 500,00</b>
+      </div>
+    </div>
+
+    <form id="form">
+      <div class="grid">
+        <div>
+          <label for="aluno">Nome Completo do Aluno *</label>
+          <input id="aluno" required placeholder="Ex: João Pedro da Silva">
+        </div>
+
+        <div>
+          <label for="idade">Idade do Aluno *</label>
+          <input id="idade" type="number" min="1" max="17" required placeholder="Ex: 8">
+        </div>
+
+        <div>
+          <label for="responsavel">Nome Completo do Responsável *</label>
+          <input id="responsavel" required placeholder="Ex: Maria Aparecida da Silva">
+        </div>
+
+        <div>
+          <label for="telefone">Telefone do Responsável *</label>
+          <input id="telefone" required placeholder="(21) 9xxxx-xxxx">
+        </div>
+
+        <div>
+          <label for="email">E-mail do Responsável *</label>
+          <input id="email" type="email" required placeholder="email@exemplo.com">
+        </div>
+
+        <div>
+          <label for="socio">Responsável é Sócio? *</label>
+          <select id="socio" required>
+            <option value="" disabled selected>Selecione</option>
+            <option value="sim">Sim (Sócio)</option>
+            <option value="nao">Não (Não sócio)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="pill" aria-live="polite">
+        <span>Valor da inscrição:</span>
+        <span id="valor">—</span>
+      </div>
+
+      <div class="error" id="errorBox"></div>
+
+      <div class="row">
+        <button class="primary" type="submit">Confirmar e enviar por e-mail</button>
+        <button class="ghost" type="button" id="limpar">Limpar</button>
+      </div>
+    </form>
+
+    <div class="success" id="successBox">
+      <h3>Inscrição preenchida ✅</h3>
+
+      <p><b>Próximo passo:</b> para confirmar a inscrição, envie o comprovante de pagamento para o WhatsApp abaixo.</p>
+      <p class="mono"><b>2196865-5554</b></p>
+
+      <div class="divider"></div>
+
+      <div class="row">
+        <button class="ghost" type="button" id="whatsBtn">Enviar mensagem no WhatsApp</button>
+        <button class="ghost" type="button" id="novaBtn">Nova inscrição</button>
+      </div>
+
+      <p class="sub" style="margin-top:10px">
+        Observação: ao clicar em “Confirmar e enviar por e-mail”, o celular/PC abrirá o aplicativo de e-mail do responsável já com a mensagem pronta.
+      </p>
+    </div>
+  </div>
+</main>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+
+  // ✅ TROQUE AQUI PARA O E-MAIL QUE VAI RECEBER AS INSCRIÇÕES:
+  const EMAIL_DESTINO = "circulomilitar.secretaria@gmail.com";
+
+  const PRICES = { sim: 350, nao: 500 };
+  const PHONE = "21968655554"; // WhatsApp (só dígitos)
+  const PHONE_DISPLAY = "2196865-5554";
+
+  function formatBRL(n){
+    return n.toLocaleString("pt-BR", { style:"currency", currency:"BRL" });
+  }
+
+  function showError(msg){
+    $("errorBox").textContent = msg;
+    $("errorBox").style.display = "block";
+  }
+  function clearError(){
+    $("errorBox").textContent = "";
+    $("errorBox").style.display = "none";
+  }
+
+  function updatePrice(){
+    const v = $("socio").value;
+    $("valor").textContent = v ? formatBRL(PRICES[v]) : "—";
+  }
+
+  $("socio").addEventListener("change", () => { clearError(); updatePrice(); });
+  ["aluno","idade","responsavel","telefone","email"].forEach(id => {
+    $(id).addEventListener("input", clearError);
+  });
+
+  $("limpar").addEventListener("click", () => {
+    $("form").reset();
+    $("valor").textContent = "—";
+    clearError();
+    $("successBox").style.display = "none";
+  });
+
+  $("novaBtn").addEventListener("click", () => {
+    $("form").reset();
+    $("valor").textContent = "—";
+    clearError();
+    $("successBox").style.display = "none";
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  function buildEmailBody({aluno, idade, responsavel, telefone, email, condicao, valor}){
+    return [
+      "INSCRIÇÃO – COLÔNIA DE FÉRIAS (CMPV)",
+      "",
+      `Aluno: ${aluno}`,
+      `Idade: ${idade}`,
+      `Responsável: ${responsavel}`,
+      `Telefone: ${telefone}`,
+      `E-mail: ${email}`,
+      `Condição: ${condicao}`,
+      `Valor: ${valor}`,
+      "",
+      `Para confirmar a inscrição, o responsável deve enviar o comprovante de pagamento para o WhatsApp ${PHONE_DISPLAY}.`,
+    ].join("\n");
+  }
+
+  $("form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    clearError();
+
+    const aluno = $("aluno").value.trim();
+    const idadeStr = $("idade").value.trim();
+    const responsavel = $("responsavel").value.trim();
+    const telefone = $("telefone").value.trim();
+    const email = $("email").value.trim();
+    const socio = $("socio").value;
+
+    if (!aluno || !idadeStr || !responsavel || !telefone || !email || !socio) {
+      showError("Preencha todos os campos obrigatórios (*).");
+      return;
+    }
+
+    const idade = Number(idadeStr);
+    if (!Number.isFinite(idade) || idade < 1 || idade > 17) {
+      showError("Informe uma idade válida (1 a 17).");
+      return;
+    }
+
+    const condicao = (socio === "sim") ? "Sócio" : "Não sócio";
+    const valorNum = PRICES[socio];
+    const valor = formatBRL(valorNum);
+    $("valor").textContent = valor;
+
+    const assunto = "Inscrição – Colônia de Férias (CMPV)";
+    const corpo = buildEmailBody({ aluno, idade, responsavel, telefone, email, condicao, valor });
+
+    const mailto = `mailto:${EMAIL_DESTINO}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}`;
+
+    // Abre o e-mail pronto
+    window.location.href = mailto;
+
+    // Mostra confirmação na tela
+    $("successBox").style.display = "block";
+    $("successBox").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  // Sua mensagem curta do WhatsApp (para enviar comprovante)
+  function buildWhatsText(){
+    return [
+      "Olá! Estou enviando o comprovante do pagamento para confirmar a inscrição na colônia de férias.",
+      ""
+    ].join("\n");
+  }
+
+  $("whatsBtn").addEventListener("click", () => {
+    const text = encodeURIComponent(buildWhatsText());
+    window.open(`https://wa.me/${PHONE}?text=${text}`, "_blank");
+  });
+</script>
+
+</body>
+</html>
